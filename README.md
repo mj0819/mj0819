@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:C8E7FF,50:DCEBFF,100:E5D9FA&height=180&section=header&text=AI%20%26%20Robotics&fontSize=45&fontColor=5278A5&animation=fadeIn" width="100%" />
+<img src="./github-y2k-profile/banner.png" width="100%" alt="AI & Robotics" />
 
-<img src="./bunny.gif" width="140" alt="Pixel Bunny" />
+<img src="./bunny.gif" width="180" alt="Pixel Bunny" />
 
 ### Mechanical Engineering × Artificial Intelligence
 
@@ -36,23 +36,19 @@
 
 ### Programming
 
-![Python](https://img.shields.io/badge/Python-C5DDF6?style=flat&logo=python&logoColor=41536F)
-![SQL](https://img.shields.io/badge/SQL-D9D5F5?style=flat&logoColor=41536F)
+<img src="./github-y2k-profile/programming.png" width="240" alt="Python, SQL" />
 
 ### AI & Computer Vision
 
-![YOLO](https://img.shields.io/badge/YOLO-F3D1E7?style=flat&logoColor=41536F)
-![CNN](https://img.shields.io/badge/CNN-D8D9FA?style=flat&logoColor=41536F)
+<img src="./github-y2k-profile/vision.png" width="240" alt="YOLO, CNN" />
 
 ### Robotics
 
-![ROS2](https://img.shields.io/badge/ROS2-C7E5E4?style=flat&logo=ros&logoColor=41536F)
+<img src="./github-y2k-profile/robotics.png" width="120" alt="ROS2" />
 
 ### Development Tools
 
-![Git](https://img.shields.io/badge/Git-F5D5CE?style=flat&logo=git&logoColor=41536F)
-![GitHub](https://img.shields.io/badge/GitHub-DDE4EF?style=flat&logo=github&logoColor=41536F)
-![Cursor](https://img.shields.io/badge/Cursor-D4DCF5?style=flat&logoColor=41536F)
+<img src="./github-y2k-profile/tools.png" width="360" alt="Git, GitHub, Cursor" />
 
 ---
 
@@ -89,6 +85,6 @@
 
 Thank you for visiting my profile! 🐰♡
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C8E7FF,50:DCEBFF,100:E5D9FA&height=100&section=footer" width="100%" />
+<img src="./github-y2k-profile/footer.png" width="100%" alt="Pastel Footer" />
 
 </div>
