@@ -1,14 +1,6 @@
 <div align="center">
 
-<img src="./github-y2k-profile/banner.png" width="100%" alt="AI & Robotics" />
-
-<img src="./bunny.gif" width="180" alt="Pixel Bunny" />
-
-### Mechanical Engineering × Artificial Intelligence
-
-**Welcome to my little universe ♡**
-
-⋆｡ﾟ☁︎｡⋆｡ ﾟ☾ ﾟ｡⋆
+<img src="./header.gif" width="100%" alt="AI & Robotics" />
 
 </div>
 
